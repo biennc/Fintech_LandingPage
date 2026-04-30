@@ -1,0 +1,83 @@
+{
+  "nav": {
+    "school": "About School",
+    "program": "Program",
+    "news": "News",
+    "partners": "Partners",
+    "gallery": "Gallery",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Financial Technology Program",
+    "subtitle": "Vietnam-Korea University of Information and Communication Technology",
+    "description": "Training FinTech experts with advanced technology skills, innovation, and global thinking",
+    "cta": "Learn More"
+  },
+  "school": {
+    "title": "About Vietnam-Korea University of Information and Communication Technology",
+    "vision": "Vision",
+    "visionDesc": "Vietnam-Korea University of Information and Communication Technology is one of Vietnam's leading universities, providing high-quality education and developing human resources for society.",
+    "mission": "Mission",
+    "missionDesc": "Training experts with deep knowledge, strong practical skills, ethics, and social responsibility.",
+    "values": "Core Values",
+    "valuesDesc": "Humanity - Dedication - Innovation",
+    "faculties": "Faculties & Institutes",
+    "students": "Students",
+    "established": "Established"
+  },
+  "about": {
+    "title": "About the Program",
+    "description": "The Financial Technology (FinTech) program at Vietnam-Korea University of Information and Communication Technology is designed to develop experts with deep knowledge of technology and finance, capable of adapting to the industry's rapid changes.",
+    "duration": "Training Duration: 4 years",
+    "credits": "Total Credits: 127"
+  },
+  "structure": {
+    "title": "Program Structure",
+    "year1": "Year 1: Fundamental Knowledge",
+    "year1Desc": "Mathematics, Basic Programming, Economics Principles",
+    "year2": "Year 2: Specialized Foundation",
+    "year2Desc": "Software Development, Finance, Databases",
+    "year3": "Year 3: FinTech Specialization",
+    "year3Desc": "Blockchain, Fintech Applications, AI in Finance",
+    "year4": "Year 4: Internship & Capstone",
+    "year4Desc": "Industry Internship, Capstone Project",
+    "outcomes": "Learning Outcomes"
+  },
+  "news": {
+    "title": "News & Events",
+    "viewMore": "View More",
+    "news1": "Financial Technology FinTech Program",
+    "news2": "Facebook Update",
+    "news3": "FinTech and Artificial Intelligence Workshop",
+    "news4": "Visit to Fintech Cube Center Korea",
+    "news5": "VKU FinTech Hub Opening"
+  },
+  "partners": {
+    "title": "Cooperation Partners",
+    "description": "We are proud to collaborate with leading organizations and enterprises in technology and finance sectors",
+    "viewWebsite": "Visit Website"
+  },
+  "gallery": {
+    "title": "Photo Gallery",
+    "campus": "Campus",
+    "events": "Events & Activities",
+    "students": "Students"
+  },
+  "cta": {
+    "title": "Ready to Join?",
+    "description": "Become part of the FinTech community at Vietnam-Korea University of Information and Communication Technology",
+    "button-contact": "Contact Us"
+  },
+    "button": {
+    "learnMore": "Learn More",
+    "contact": "Contact Us"
+  },
+  "footer": {
+    "about": "About VKU FinTech",
+    "description": "Vietnam-Korea University of Information and Communication Technology - Training leading FinTech experts",
+    "links": "Links",
+    "contact": "Contact",
+    "address": "Da Nang, Vietnam",
+    "copyright": "© 2026 VKU FinTech. All rights reserved."
+  }
+}

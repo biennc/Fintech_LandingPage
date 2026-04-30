@@ -1,0 +1,82 @@
+{
+  "nav": {
+    "school": "Về Trường",
+    "program": "Chương Trình",
+    "news": "Tin Tức",
+    "partners": "Đối Tác",
+    "gallery": "Thư Viện",
+    "contact": "Liên Hệ"
+  },
+  "hero": {
+    "title": "Ngành Công Nghệ Tài Chính",
+    "subtitle": "Trường Đại học Công nghệ Thông tin và Truyền thông Việt Hàn",
+    "description": "Đào tạo những chuyên gia FinTech với kỹ năng công nghệ cao, sáng tạo và tư duy toàn cầu",
+    "cta": "Tìm hiểu thêm"
+  },
+  "school": {
+    "title": "Về Trường Đại học Công nghệ Thông tin và Truyền thông Việt Hàn",
+    "vision": "Tầm Nhìn",
+    "visionDesc": "Trường Đại học Công nghệ Thông tin và Truyền thông Việt Hàn là một trong những trường đại học hàng đầu của Việt Nam, cung cấp giáo dục chất lượng cao và nâng cao nhân lực cho xã hội.",
+    "mission": "Sứ Mệnh",
+    "missionDesc": "Đào tạo những chuyên gia có kiến thức sâu, kỹ năng thực tiễn mạnh, có đạo đức và trách nhiệm xã hội.",
+    "values": "Giá Trị Cốt Lõi",
+    "valuesDesc": "Nhân bản - Phương sự - Khai phóng",
+    "faculties": "Các Khoa, Viện",
+    "students": "Sinh Viên",
+    "established": "Thành lập"
+  },
+  "about": {
+    "title": "Về Ngành Công Nghệ Tài Chính",
+    "description": "Ngành Công Nghệ Tài Chính (FinTech) tại Trường Đại học Công nghệ Thông tin và Truyền thông Việt Hàn được thiết kế để đào tạo những chuyên gia hiểu biết sâu về công nghệ và tài chính, có khả năng thích ứng với sự thay đổi nhanh chóng của ngành.",
+    "duration": "Thời gian đào tạo: 4 năm",
+    "credits": "Tổng số tín chỉ: 127"
+  },
+  "structure": {
+    "title": "Cấu Trúc Chương Trình",
+    "year1": "Năm 1: Kiến thức cơ bản",
+    "year1Desc": "Toán học, Lập trình cơ bản, Nguyên lý Kinh tế",
+    "year2": "Năm 2: Nền tảng chuyên ngành",
+    "year2Desc": "Phát triển phần mềm, Tài chính, Cơ sở dữ liệu",
+    "year3": "Năm 3: Chuyên sâu FinTech",
+    "year3Desc": "Blockchain, Fintech Applications, AI trong Tài chính",
+    "year4": "Năm 4: Thực hành & Đồ án",
+    "year4Desc": "Thực tập doanh nghiệp, Đồ án tốt nghiệp",
+    "outcomes": "Kết Quả Học Tập"
+  },
+  "news": {
+    "title": "Tin Tức & Sự Kiện",
+    "viewMore": "Xem thêm",
+    "news1": "Ngành Công Nghệ Tài Chính FinTech",
+    "news2": "Cập nhật từ Facebook",
+    "news3": "Hội thảo Công Nghệ Tài Chính và Trí Tuệ Nhân Tạo",
+    "news4": "Tham Quan Trung Tâm Fintech Cube Hàn Quốc",
+    "news5": "Khai Trương VKU FinTech Hub"
+  },
+  "partners": {
+    "title": "Các Đối Tác Hợp Tác",
+    "description": "Chúng tôi tự hào hợp tác với những tổ chức, doanh nghiệp hàng đầu trong lĩnh vực công nghệ và tài chính",
+    "viewWebsite": "Xem Website"
+  },
+  "gallery": {
+    "title": "Thư Viện Ảnh",
+    "campus": "Khuôn viên nhà trường",
+    "events": "Sự kiện & Hoạt động",
+    "students": "Sinh viên"
+  },
+  "cta": {
+    "title": "Sẵn Sàng Tham Gia?",
+    "description": "Trở thành một phần của cộng đồng FinTech tại Trường Đại học Công nghệ Thông tin và Truyền thông Việt Hàn"
+  },
+  "button": {
+    "learnMore": "Tìm hiểu thêm",
+    "contact": "Liên hệ ngay"
+  },
+  "footer": {
+    "about": "Về VKU FinTech",
+    "description": "Trường Đại học Công nghệ Thông tin và Truyền thông Việt Hàn - Đào tạo những chuyên gia Fintech hàng đầu",
+    "links": "Liên kết",
+    "contact": "Liên hệ",
+    "address": "Đà Nẵng, Việt Nam",
+    "copyright": "© 2026 VKU FinTech. All rights reserved."
+  }
+}
